@@ -53,3 +53,5 @@ Desktop.ini
 # Jupyter Notebook (если вдруг понадобится)
 # ==========================================
 .ipynb_checkpoints
+
+*/results
